@@ -1,5 +1,10 @@
 # Pinchflat HA App Changelog
 
+## 2025.9.26.10 (Pinchflat v2025.6.6 modified [+ Deno, FFmpeg Update])
+
+  * Update FFmpeg https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-11-16-23-35/ffmpeg-N-128970-g11337618b2-linuxarm64-gpl.tar.xz
+  * Update Deno implicitly
+
 
 ## 2025.9.26.09 (Pinchflat v2025.6.6 modified [+ Deno, FFmpeg Update])
 
