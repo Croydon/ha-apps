@@ -1,5 +1,9 @@
 # Picture of the Day HA App Changelog
 
+## 0.6.1.1 (POD v0.6.1)
+
+  * Add Readme and icon
+
 ## 0.6.1.0 (POD v0.6.1)
 
   * Update upstream
