@@ -1,5 +1,9 @@
 # Matrix Burn Bot HA App Changelog
 
+## 0.5.0
+
+  * Add Readme and icon
+  
 ## 0.4.0
 
   * Allow JSON init via Home Assistant App options
